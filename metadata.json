@@ -1,0 +1,6 @@
+{
+  "name": "은쩡샘의 에듀테크 & 게이미피케이션 수업·학급경영 올인원 쇼케이스",
+  "description": "게이미피케이션 수학 웹앱, 외부 AI 생태계 결합(비에트 AI 튜터), 인터랙티브 활동지, 학급경영 10대 웹앱 아카이브 및 특징 비교 표",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
